@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestra Boda</title>
+
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- PORTADA -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <h1>Carlos & Andrea</h1>
+      <p class="hero-date">15 de Agosto de 2026 · Lima</p>
+      <p class="hero-quote">“El amor que crece en calma”</p>
+
+      <a href="#rsvp" class="btn-primary">Confirmar asistencia</a>
+
+      <div id="countdown" class="countdown"></div>
+    </div>
+  </section>
+
+  <!-- DETALLES -->
+  <section class="section">
+    <h2>Detalles del evento</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Ceremonia</h3>
+        <p>4:00 p.m.</p>
+        <p>Iglesia San José</p>
+        <a href="#" class="link">Ver mapa</a>
+      </div>
+
+      <div class="card">
+        <h3>Recepción</h3>
+        <p>6:00 p.m.</p>
+        <p>Casa Hacienda</p>
+      </div>
+
+      <div class="card">
+        <h3>Código de vestimenta</h3>
+        <p>Formal elegante</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="section alt" id="rsvp">
+    <h2>Confirmación de asistencia</h2>
+
+    <form class="rsvp-form">
+      <input type="text" placeholder="Nombre completo" required>
+
+      <select required>
+        <option value="">¿Asistirás?</option>
+        <option>Sí</option>
+        <option>No</option>
+      </select>
+
+      <input type="number" min="1" placeholder="Número de invitados">
+
+      <input type="text" placeholder="Restricciones alimenticias">
+
+      <button type="submit" class="btn-primary">Enviar confirmación</button>
+    </form>
+  </section>
+
+  <!-- REGALOS -->
+  <section class="section">
+    <h2>Regalos</h2>
+    <p class="text-center">
+      Su presencia es nuestro mayor regalo.  
+      Si desean obsequiarnos algo adicional, pueden hacerlo aquí:
+    </p>
+
+    <div class="gift-options">
+      <a href="#" class="link">Lista de regalos</a>
+      <p>Yape / Plin: 999 999 999</p>
+    </div>
+  </section>
+
+  <!-- HISTORIA / GALERÍA -->
+  <section class="section alt">
+    <h2>Nuestra historia</h2>
+
+    <div class="gallery">
+      <img src="img1.jpg" alt="">
+      <img src="img2.jpg" alt="">
+      <img src="img3.jpg" alt="">
+    </div>
+  </section>
+
+  <!-- GUÍA -->
+  <section class="section guide">
+    <h2>Guía para invitados</h2>
+
+    <ul>
+      <li>Hoteles cercanos disponibles</li>
+      <li>Transporte recomendado desde 3:00 p.m.</li>
+      <li>Llegar con 30 minutos de anticipación</li>
+    </ul>
+  </section>
+
+  <!-- COMUNICADOS -->
+  <section class="section notices">
+    <h2>Comunicados importantes</h2>
+    <p>Pronto compartiremos más detalles.</p>
+  </section>
+
+  <footer>
+    <p>Con amor, Carlos & Andrea</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
